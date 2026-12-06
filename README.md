@@ -11,8 +11,12 @@ Portfolio websites for students and fresh grads in Malaysia. Get noticed. Get hi
 | `brand/` | Logo source (`logo.html`) and the exported PNGs in `brand/Hunting Shark Logos/` |
 | `docs/` | Optional Google Sheet setup for collecting design briefs |
 
+## Hosting (Vercel)
+
+The site is hosted on Vercel, linked to this repo. Project settings: Framework Preset **Other**, Root Directory **`website`**, no build command.
+
 ## Updating the live site
 
-Edit the files, then commit and push to `main`. GitHub Actions publishes the `website/` folder to GitHub Pages within a minute or two.
+Edit the files, then commit and push to `main`. Vercel publishes the change within a minute or two.
 
 To preview locally, double-click `website/index.html`.
