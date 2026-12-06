@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Design Brief · Hunting Shark</title>
+  <meta name="description" content="Tell Hunting Shark about your style, content and ideas for your portfolio website. Takes about 5 minutes.">
+  <meta name="theme-color" content="#0e4c92">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='90'%3E🦈%3C/text%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@700&family=Patrick+Hand&family=Fredoka:wght@500;600;700&family=Nunito:wght@400;600;700;800&family=Noto+Sans+SC:wght@400;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../site.css">
+  <link rel="stylesheet" href="brief.css">
+</head>
+<body class="brief-page">
+
+  <header class="nav">
+    <a href="../index.html" class="logo" aria-label="Hunting Shark home">
+      <span class="logo-mark" data-shark="logo"></span>
+      <span class="logo-text">Hunting<b>Shark</b></span>
+    </a>
+    <div class="nav-tools">
+      <div class="lang-switch" role="group" aria-label="Language">
+        <button data-lang="en" class="active">EN</button>
+        <button data-lang="zh">中文</button>
+      </div>
+    </div>
+  </header>
+
+  <main class="brief">
+    <div class="brief-head">
+      <h1 id="brief-title">Design brief</h1>
+      <p id="brief-sub" class="muted"></p>
+    </div>
+
+    <div class="progress" aria-hidden="true">
+      <div class="progress-track"><div class="progress-fill" id="progress-fill"></div></div>
+      <div class="progress-shark" id="progress-shark" data-shark="progress"></div>
+    </div>
+    <ol class="step-dots" id="step-dots"></ol>
+
+    <section class="brief-card" id="brief-card">
+      <h2 id="step-title"></h2>
+      <p id="step-intro" class="muted"></p>
+      <form id="step-body" novalidate></form>
+      <div class="brief-nav">
+        <button type="button" class="btn btn-ghost" id="back-btn">← Back</button>
+        <button type="button" class="btn btn-gold" id="next-btn">Next →</button>
+      </div>
+    </section>
+
+    <p class="saved-note" id="saved-note"></p>
+  </main>
+
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+
+  <script src="../pricing.js"></script>
+  <script src="../shark.js"></script>
+  <script src="brief.js"></script>
+</body>
+</html>

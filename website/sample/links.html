@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Aira Lim — Links</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@600;700&family=Nunito:wght@600;800&display=swap" rel="stylesheet">
+  <style>
+    :root { --ink: #2b2140; --pink: #ff7a9c; --violet: #7b61ff; --yellow: #ffd166; --card: #fff; --bg: #fff7fb; --muted: #6f6787; }
+    @media (prefers-color-scheme: dark) {
+      :root:not([data-theme="light"]) { --ink: #f4efff; --card: #241e40; --bg: #17132a; --muted: #b1a8cc; }
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0; min-height: 100vh; font-family: "Nunito", system-ui, sans-serif; color: var(--ink);
+      background: radial-gradient(circle at 20% 10%, #ffd6e3 0, transparent 40%), radial-gradient(circle at 80% 90%, #d9d2ff 0, transparent 40%), var(--bg);
+      display: grid; place-items: start center; padding: 48px 16px;
+    }
+    .wrap { width: 100%; max-width: 420px; text-align: center; }
+    .avatar { width: 96px; height: 96px; border-radius: 50%; margin: 0 auto 12px; display: grid; place-items: center; font: 700 2rem "Fredoka", sans-serif; color: #fff; background: linear-gradient(135deg, var(--pink), var(--violet)); border: 4px solid var(--card); box-shadow: 0 10px 30px -10px rgba(123,97,255,.5); }
+    h1 { font: 700 1.6rem "Fredoka", sans-serif; margin: 0; }
+    p { color: var(--muted); margin: 4px 0 24px; }
+    a.link { display: flex; align-items: center; justify-content: center; gap: 8px; padding: 14px 18px; margin-bottom: 12px; border-radius: 16px; background: var(--card); color: var(--ink); text-decoration: none; font-weight: 800; border: 2px solid var(--ink); box-shadow: 0 5px 0 var(--ink); transition: transform .15s, box-shadow .15s; }
+    a.link:hover { transform: translateY(-2px); box-shadow: 0 7px 0 var(--ink); }
+    a.link.main { background: var(--pink); color: #fff; border-color: var(--pink); box-shadow: 0 5px 0 #e05a7d; }
+    small { display: block; margin-top: 28px; color: var(--muted); }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <div class="avatar">AL</div>
+    <h1>Aira Lim ✨</h1>
+    <p>Frontend Developer · Fresh grad 2026 · KL</p>
+    <a class="link main" href="index.html">🌐 My portfolio</a>
+    <a class="link" href="resume.pdf" download="Aira-Lim-Resume.pdf">📄 Download my resume</a>
+    <a class="link" href="index.html#projects">💻 Projects &amp; demos</a>
+    <a class="link" href="index.html#contact">💌 Say hello</a>
+    <small>Sample page · fictional profile</small>
+  </div>
+</body>
+</html>

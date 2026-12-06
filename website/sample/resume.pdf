@@ -1,0 +1,54 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [3 0 R] /Count 1 >>
+endobj
+3 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 5 0 R /F2 6 0 R >> >> /Contents 4 0 R >>
+endobj
+4 0 obj
+<< /Length 1314 >>
+stream
+BT
+/F2 24 Tf 1 0 0 1 60 790 Tm (Aira Lim) Tj
+/F1 12 Tf 1 0 0 1 60 758 Tm (Frontend Developer  |  Kuala Lumpur  |  aira.lim@example.com) Tj
+/F1 10 Tf 1 0 0 1 60 738 Tm (SAMPLE RESUME - fictional person for demo purposes) Tj
+/F2 14 Tf 1 0 0 1 60 710 Tm (Education) Tj
+/F1 11 Tf 1 0 0 1 60 688 Tm (Bachelor of Computer Science \(Hons\), Sample University, 2022-2026) Tj
+/F1 11 Tf 1 0 0 1 60 669 Tm (CGPA 3.72  -  Dean's List x4) Tj
+/F2 14 Tf 1 0 0 1 60 640 Tm (Experience) Tj
+/F1 11 Tf 1 0 0 1 60 618 Tm (Frontend Developer Intern, Sample Tech Sdn Bhd \(2025\)) Tj
+/F1 11 Tf 1 0 0 1 60 599 Tm (- Rebuilt the customer dashboard in React, used by 3,000+ customers) Tj
+/F1 11 Tf 1 0 0 1 60 580 Tm (- Cut page load time by 35% with code-splitting and image optimisation) Tj
+/F2 14 Tf 1 0 0 1 60 551 Tm (Projects) Tj
+/F1 11 Tf 1 0 0 1 60 529 Tm (KopiQueue - campus cafe queue & pre-order app \(React, Firebase\)) Tj
+/F1 11 Tf 1 0 0 1 60 510 Tm (Jom Recycle - recycling drop-off map with badges \(Leaflet, Node.js\)) Tj
+/F1 11 Tf 1 0 0 1 60 491 Tm (Study Buddy Bot - Telegram revision planner \(Python\)) Tj
+/F2 14 Tf 1 0 0 1 60 462 Tm (Skills) Tj
+/F1 11 Tf 1 0 0 1 60 440 Tm (HTML, CSS, JavaScript, React, Figma, Firebase, Node.js, Python) Tj
+/F1 11 Tf 1 0 0 1 60 421 Tm (Languages: English, Bahasa Melayu, Mandarin) Tj
+ET
+endstream
+endobj
+5 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+6 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold >>
+endobj
+xref
+0 7
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000115 00000 n 
+0000000251 00000 n 
+0000001617 00000 n 
+0000001687 00000 n 
+trailer
+<< /Size 7 /Root 1 0 R >>
+startxref
+1762
+%%EOF

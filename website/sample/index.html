@@ -1,0 +1,323 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Aira Lim — Sample Portfolio</title>
+  <meta name="description" content="Sample portfolio design for a fictional fresh graduate. Every add-on can be toggled live.">
+  <!-- Link preview (Open Graph) add-on: these tags make WhatsApp / LinkedIn show a nice card -->
+  <meta property="og:title" content="Aira Lim — Frontend Developer">
+  <meta property="og:description" content="Fresh CS grad who builds friendly web apps. See my projects!">
+  <meta property="og:type" content="website">
+  <meta name="theme-color" content="#ff7a9c">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@600;700&family=Patrick+Hand&family=Fredoka:wght@500;600;700&family=Nunito:wght@400;600;700;800&family=Noto+Sans+SC:wght@400;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body id="top">
+
+  <!-- ============ INTRO SCREEN (add-on: intro) ============ -->
+  <div id="intro" class="intro" aria-hidden="true">
+    <div class="intro-name" id="intro-name"></div>
+    <div class="intro-bar"><span></span></div>
+  </div>
+
+  <!-- ============ FESTIVE DECORATIONS (add-on: festive) ============ -->
+  <div id="festive-deco" class="festive-deco" aria-hidden="true"></div>
+  <div id="festive-ribbon" class="festive-ribbon" hidden></div>
+
+  <canvas id="particles" aria-hidden="true"></canvas>
+
+  <div class="demo-banner">
+    <a href="../index.html" class="back-link">← Back to <span class="brand-name">Hunting Shark</span></a>
+    <span>✨ <b>Sample design</b> · fictional profile</span>
+    <span class="demo-hint">Open the <b>Add-on Studio</b> ↘ to switch features on/off</span>
+  </div>
+
+  <!-- ============ NAV ============ -->
+  <header class="nav">
+    <a href="#top" class="nav-logo">aira<span>.</span></a>
+    <nav class="nav-links" id="nav-links">
+      <a href="#about" data-i18n="nav.about">About</a>
+      <a href="#projects" data-i18n="nav.projects" data-addon="projects">Projects</a>
+      <a href="#journey" data-i18n="nav.journey">Journey</a>
+      <a href="#blog" data-i18n="nav.blog" data-addon="blog">Blog</a>
+      <a href="#contact" data-i18n="nav.contact" data-addon="contact">Contact</a>
+    </nav>
+    <div class="nav-tools">
+      <div class="lang-switch" role="group" aria-label="Language">
+        <button data-lang="en" class="active">EN</button>
+        <button data-lang="ms">BM</button>
+        <button data-lang="zh">中</button>
+      </div>
+      <button class="icon-btn" id="music-btn" data-addon="music" title="Background music" aria-label="Toggle music">🎵</button>
+      <button class="icon-btn" id="theme-btn" data-addon="darkmode" title="Dark / light mode" aria-label="Toggle dark mode">🌙</button>
+      <button class="icon-btn menu-btn" id="menu-btn" aria-label="Menu">☰</button>
+    </div>
+  </header>
+
+  <main>
+
+    <!-- ============ HERO ============ -->
+    <section class="hero">
+      <div class="hero-text">
+        <p class="hero-hello" data-i18n="hero.hello">Hi there, I'm</p>
+        <h1 class="hero-name">Aira Lim <span class="wave">👋</span></h1>
+        <p class="hero-role">
+          <span data-i18n="hero.iam">I'm a</span>
+          <span class="typed" id="typed">Frontend Developer</span><span class="caret" data-addon="typing">|</span>
+        </p>
+        <p class="hero-sub" data-i18n="hero.sub">Fresh Computer Science grad (2026) who loves building friendly, colourful web apps.</p>
+        <div class="hero-cta">
+          <a href="#projects" class="btn btn-primary" data-i18n="hero.cta1" data-addon="projects">See my projects</a>
+          <a href="resume.pdf" download="Aira-Lim-Resume.pdf" class="btn btn-ghost" data-addon="resume">⬇ <span data-i18n="hero.cta2">Download resume</span></a>
+          <a href="#contact" class="btn btn-ghost" data-addon="contact" data-i18n="hero.cta3">Say hello</a>
+        </div>
+        <p class="visitor-count" data-addon="counter">👀 <b id="visitor-num">1,284</b> <span data-i18n="hero.visitors">visitors so far</span></p>
+      </div>
+      <div class="hero-art">
+        <div class="blob b1"></div><div class="blob b2"></div><div class="blob b3"></div>
+        <!-- Illustrated avatar (fictional person, no real photo) -->
+        <svg class="avatar" viewBox="0 0 200 200" role="img" aria-label="Illustrated avatar of Aira">
+          <circle cx="100" cy="100" r="96" fill="#ffe3ec"/>
+          <path d="M40 190c6-40 30-58 60-58s54 18 60 58z" fill="#7b61ff"/>
+          <path d="M84 128h32v18c0 9-32 9-32 0z" fill="#f6c7a8"/>
+          <path d="M52 92c0-36 22-58 48-58s48 22 48 58c0 30-6 52-10 62H62c-4-10-10-32-10-62z" fill="#2b2140"/>
+          <ellipse cx="100" cy="96" rx="36" ry="40" fill="#f9d3b8"/>
+          <path d="M64 86c8-26 26-34 40-34 18 0 30 10 34 30-14-4-30-12-38-22-6 14-20 22-36 26z" fill="#2b2140"/>
+          <circle cx="86" cy="100" r="4.5" fill="#2b2140"/><circle cx="114" cy="100" r="4.5" fill="#2b2140"/>
+          <circle cx="78" cy="112" r="6" fill="#ff9bb3" opacity=".6"/><circle cx="122" cy="112" r="6" fill="#ff9bb3" opacity=".6"/>
+          <path d="M92 116q8 8 16 0" stroke="#2b2140" stroke-width="3" fill="none" stroke-linecap="round"/>
+          <circle cx="146" cy="58" r="10" fill="#ffd166"/><path d="M140 58h12M146 52v12" stroke="#fff" stroke-width="2"/>
+        </svg>
+        <div class="float-chip c1">⚛️ React</div>
+        <div class="float-chip c2">🎨 UI/UX</div>
+        <div class="float-chip c3">🔥 Firebase</div>
+      </div>
+    </section>
+
+    <!-- ============ ABOUT ============ -->
+    <section id="about" class="section">
+      <h2 class="section-title"><span data-i18n="about.title">About me</span><span class="price-tag" data-tag="writeup"></span></h2>
+      <div class="about-grid">
+        <div class="card about-card">
+          <p data-i18n="about.p1">I'm a Computer Science graduate from Kuala Lumpur who enjoys turning messy ideas into apps people actually like using. During my internship I shipped features used by 3,000+ customers, and I still get excited every time a button animation feels just right.</p>
+          <p data-i18n="about.p2">Right now I'm looking for a junior frontend or UI developer role where I can keep learning, work with a kind team and build things that matter.</p>
+          <div class="about-facts">
+            <span>📍 Kuala Lumpur</span><span>🎓 CS, 2026</span><span>💬 EN · BM · 中文</span><span>🟢 <span data-i18n="about.open">Open to work</span></span>
+          </div>
+        </div>
+        <div class="card skills-card">
+          <h3><span data-i18n="skills.title">Skills</span><span class="price-tag" data-tag="skills"></span></h3>
+          <div class="skill" style="--v:90%"><span>HTML / CSS</span><div class="bar"><i></i></div></div>
+          <div class="skill" style="--v:82%"><span>JavaScript / React</span><div class="bar"><i></i></div></div>
+          <div class="skill" style="--v:75%"><span>Figma / UI Design</span><div class="bar"><i></i></div></div>
+          <div class="skill" style="--v:65%"><span>Firebase / Node.js</span><div class="bar"><i></i></div></div>
+          <div class="skill" style="--v:60%"><span>Python</span><div class="bar"><i></i></div></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ PROJECTS (Pro package) ============ -->
+    <section id="projects" class="section" data-addon="projects">
+      <h2 class="section-title"><span data-i18n="projects.title">Projects</span><span class="price-tag" data-tag="projects"></span></h2>
+      <div class="projects">
+        <article class="card project">
+          <div class="thumb t1"><div class="mock"><b>☕ KopiQueue</b><span>Order #A12 · ready in 4 min</span><i></i><i></i></div></div>
+          <h3>KopiQueue</h3>
+          <p data-i18n="projects.p1">A queue & pre-order app for campus cafés. Cut lunch-hour waiting time by ~40% in a 2-week pilot.</p>
+          <div class="tags"><span>React</span><span>Firebase</span><span>PWA</span></div>
+          <div class="project-links"><a href="#" class="demo-link" data-kind="GitHub">GitHub</a><a href="#" class="demo-link" data-kind="YouTube">▶ Demo video</a></div>
+        </article>
+        <article class="card project">
+          <div class="thumb t2"><div class="mock"><b>♻️ Jom Recycle</b><span>12 drop-off points near you</span><i></i><i></i></div></div>
+          <h3>Jom Recycle</h3>
+          <p data-i18n="projects.p2">A map of recycling drop-off points with a points-and-badges system to keep neighbours motivated.</p>
+          <div class="tags"><span>Leaflet</span><span>Node.js</span><span>MongoDB</span></div>
+          <div class="project-links"><a href="#" class="demo-link" data-kind="GitHub">GitHub</a><a href="#" class="demo-link" data-kind="Live site">Live site ↗</a></div>
+        </article>
+        <article class="card project">
+          <div class="thumb t3"><div class="mock"><b>🤖 Study Buddy</b><span>"Revise Chapter 4 at 9pm!"</span><i></i><i></i></div></div>
+          <h3>Study Buddy Bot</h3>
+          <p data-i18n="projects.p3">A Telegram bot that builds a revision timetable from your exam dates and nudges you to stay on track.</p>
+          <div class="tags"><span>Python</span><span>Telegram API</span></div>
+          <div class="project-links"><a href="#" class="demo-link" data-kind="GitHub">GitHub</a><a href="#" class="demo-link" data-kind="YouTube">▶ Demo video</a></div>
+        </article>
+      </div>
+    </section>
+
+    <!-- ============ TIMELINE (add-on) ============ -->
+    <section id="journey" class="section">
+      <h2 class="section-title"><span data-i18n="journey.title">My journey</span><span class="price-tag pkg">In every package</span></h2>
+      <ol class="timeline">
+        <li><span class="t-date">2026</span><div class="card"><b>🎓 Bachelor of Computer Science (Hons)</b><p>Sample University · CGPA 3.72 · Dean's List ×4</p></div></li>
+        <li><span class="t-date">2025</span><div class="card"><b>💼 Frontend Developer Intern</b><p>Sample Tech Sdn Bhd · Built the customer dashboard in React</p></div></li>
+        <li><span class="t-date">2024</span><div class="card"><b>🏆 Campus Hackathon — 1st Place</b><p>Built KopiQueue in 36 hours with 3 friends</p></div></li>
+        <li><span class="t-date">2023</span><div class="card"><b>🧑‍🤝‍🧑 Vice President, Coding Club</b><p>Ran weekly workshops for 60+ first-year students</p></div></li>
+      </ol>
+    </section>
+
+    <!-- ============ CERTIFICATES (add-on) ============ -->
+    <section class="section" data-addon="certs">
+      <h2 class="section-title"><span data-i18n="certs.title">Certificates</span><span class="price-tag" data-tag="certs"></span></h2>
+      <p class="section-sub" data-i18n="certs.sub">Click any certificate to zoom in.</p>
+      <div class="certs">
+        <button class="cert c-a" data-title="Cloud Fundamentals" data-org="Sample Cloud Academy" data-year="2025"><span class="seal">☁️</span><b>Cloud Fundamentals</b><small>2025</small></button>
+        <button class="cert c-b" data-title="UX Design Foundations" data-org="Sample Design School" data-year="2024"><span class="seal">🎨</span><b>UX Design Foundations</b><small>2024</small></button>
+        <button class="cert c-c" data-title="Hackathon — 1st Place" data-org="Campus Hackathon" data-year="2024"><span class="seal">🏆</span><b>Hackathon 1st Place</b><small>2024</small></button>
+        <button class="cert c-d" data-title="Dean's List ×4" data-org="Sample University" data-year="2022–2026"><span class="seal">⭐</span><b>Dean's List ×4</b><small>2022–2026</small></button>
+      </div>
+    </section>
+
+    <!-- ============ TESTIMONIALS (add-on) ============ -->
+    <section class="section" data-addon="testimonials">
+      <h2 class="section-title"><span data-i18n="testi.title">Kind words</span><span class="price-tag" data-tag="testimonials"></span></h2>
+      <div class="testis">
+        <blockquote class="card testi"><p>"Aira picked up our codebase in a week and shipped the dashboard redesign ahead of schedule. Any team would be lucky to have her."</p><footer>— Internship Supervisor, Sample Tech</footer></blockquote>
+        <blockquote class="card testi"><p>"One of the most curious students I've taught. Her final-year project was the class favourite."</p><footer>— Dr. Sarah, Lecturer</footer></blockquote>
+      </div>
+    </section>
+
+    <!-- ============ BLOG (add-on) ============ -->
+    <section id="blog" class="section" data-addon="blog">
+      <h2 class="section-title"><span data-i18n="blog.title">Blog</span><span class="price-tag" data-tag="blog"></span></h2>
+      <div class="posts">
+        <a href="#" class="card post demo-link" data-kind="Blog post"><small>Nov 2026 · 4 min</small><b>What I learned from my first 100 days as an intern</b></a>
+        <a href="#" class="card post demo-link" data-kind="Blog post"><small>Sep 2026 · 6 min</small><b>How we built KopiQueue in 36 hours</b></a>
+        <a href="#" class="card post demo-link" data-kind="Blog post"><small>Jul 2026 · 3 min</small><b>5 Figma tricks I wish I knew in Year 1</b></a>
+      </div>
+    </section>
+
+    <!-- ============ JOB-HUNT TOOLKIT (behind-the-scenes add-ons) ============ -->
+    <section class="section toolkit" data-group="toolkit">
+      <h2 class="section-title"><span data-i18n="toolkit.title">Job-hunt toolkit</span></h2>
+      <p class="section-sub" data-i18n="toolkit.sub">These work behind the scenes. Here's what they look like in real life.</p>
+      <div class="tool-grid">
+
+        <div class="card tool" data-addon="qr">
+          <h3>📱 <span data-i18n="toolkit.qr">QR code for your resume</span><span class="price-tag" data-tag="qr"></span></h3>
+          <div class="qr-wrap"><div id="qr"></div></div>
+          <p class="muted" data-i18n="toolkit.qrSub">Print it on your resume or name card for job fairs.</p>
+        </div>
+
+        <div class="card tool" data-addon="preview">
+          <h3>💬 <span data-i18n="toolkit.preview">Link preview on WhatsApp</span><span class="price-tag" data-tag="preview"></span></h3>
+          <div class="wa">
+            <div class="wa-bubble">
+              <div class="wa-card">
+                <div class="wa-img"><span>Aira Lim</span><small>Frontend Developer</small></div>
+                <b>Aira Lim — Frontend Developer</b>
+                <small>Fresh CS grad who builds friendly web apps.</small>
+                <small class="wa-url">airalim.my</small>
+              </div>
+              <span>Hi! Here's my portfolio 😊 airalim.my</span>
+              <em>10:24 ✓✓</em>
+            </div>
+          </div>
+        </div>
+
+        <div class="card tool" data-addon="google">
+          <h3>🔍 <span data-i18n="toolkit.google">Show up on Google</span><span class="price-tag" data-tag="google"></span></h3>
+          <div class="gsearch">
+            <div class="g-bar">aira lim developer</div>
+            <div class="g-result">
+              <small>airalim.my</small>
+              <b>Aira Lim — Frontend Developer | Portfolio</b>
+              <p>Fresh Computer Science grad who loves building friendly, colourful web apps. Projects, resume and contact…</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="card tool" data-addon="banner">
+          <h3>🖼️ <span data-i18n="toolkit.banner">Matching LinkedIn banner</span><span class="price-tag" data-tag="banner"></span></h3>
+          <div class="li-mock">
+            <div class="li-banner"><span>Building friendly web apps ✨</span><small>React · UI/UX · Firebase</small></div>
+            <div class="li-avatar">AL</div>
+            <div class="li-info"><b>Aira Lim</b><small>Frontend Developer · Open to work</small></div>
+          </div>
+        </div>
+
+        <div class="card tool" data-addon="linkinbio">
+          <h3>🔗 <span data-i18n="toolkit.links">Link-in-bio page</span><span class="price-tag" data-tag="linkinbio"></span></h3>
+          <p class="muted" data-i18n="toolkit.linksSub">One link for your Instagram / TikTok bio with all your links.</p>
+          <a href="links.html" class="btn btn-primary btn-sm" target="_blank" rel="noopener">Open sample ↗</a>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- ============ CONTACT (add-on) ============ -->
+    <section id="contact" class="section" data-addon="contact">
+      <h2 class="section-title"><span data-i18n="contact.title">Let's talk</span><span class="price-tag" data-tag="contact"></span></h2>
+      <form class="card contact-form" id="contact-form">
+        <label><span data-i18n="contact.name">Your name</span><input required name="name" placeholder="e.g. Hiring Manager"></label>
+        <label><span data-i18n="contact.email">Email</span><input required type="email" name="email" placeholder="you@company.com"></label>
+        <label class="full"><span data-i18n="contact.msg">Message</span><textarea required name="message" rows="4" placeholder="Hi Aira, we'd love to chat about…"></textarea></label>
+        <button class="btn btn-primary" type="submit" data-i18n="contact.send">Send message 🚀</button>
+      </form>
+    </section>
+
+  </main>
+
+  <footer class="footer">
+    <p>© 2026 Aira Lim · <span data-i18n="footer.made">Made with</span> 💖 · <span class="muted">Sample design by <span class="brand-name">Your Brand</span></span></p>
+  </footer>
+
+  <!-- ============ PET (add-on) ============ -->
+  <div id="pet" class="pet" data-addon="pet" title="Click me!">
+    <div class="pet-bubble" id="pet-bubble"></div>
+    <svg viewBox="0 0 120 110" class="pet-svg" id="pet-svg" aria-hidden="true"></svg>
+  </div>
+
+  <!-- ============ EASTER-EGG GAME (add-on) ============ -->
+  <div id="game" class="game" hidden>
+    <div class="game-hud"><span>⭐ <b id="game-score">0</b></span><span>⏱ <b id="game-time">12</b>s</span><button id="game-close" aria-label="Close game">✕</button></div>
+    <div class="game-msg" id="game-msg"></div>
+    <div class="game-field" id="game-field"></div>
+  </div>
+
+  <!-- ============ LIGHTBOX ============ -->
+  <div id="lightbox" class="lightbox" hidden>
+    <div class="lb-cert" id="lb-cert"></div>
+  </div>
+
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+
+  <!-- ============ ADD-ON STUDIO (sales demo panel — remove on client sites) ============ -->
+  <button id="studio-btn" class="studio-btn">✨ Add-on Studio <b id="studio-total-mini">RM0</b></button>
+  <aside id="studio" class="studio" aria-label="Add-on Studio" hidden>
+    <div class="studio-head">
+      <div>
+        <b>✨ Add-on Studio</b>
+        <small>Toggle features to see them live</small>
+      </div>
+      <button id="studio-close" aria-label="Close studio">✕</button>
+    </div>
+    <div class="studio-body" id="studio-body"></div>
+    <div class="studio-foot">
+      <div class="studio-total"><span>Estimated total</span><b id="studio-total">RM0</b></div>
+      <small id="studio-breakdown"></small>
+      <button id="confirm-btn" class="btn btn-primary confirm-btn" type="button">Confirm my picks ✓</button>
+    </div>
+  </aside>
+
+  <!-- ============ ORDER NOTE (summary after Confirm) ============ -->
+  <div id="order" class="order-overlay" hidden>
+    <div class="note" role="dialog" aria-modal="true" aria-labelledby="note-title">
+      <span class="tape tape-l"></span><span class="tape tape-r"></span>
+      <div id="note-body"></div>
+      <div class="note-actions">
+        <button class="btn btn-ghost btn-sm" id="note-edit" type="button">✏️ Edit picks</button>
+        <button class="btn btn-ghost btn-sm" id="note-copy" type="button">📋 Copy</button>
+        <button class="btn btn-primary btn-sm wa-btn" id="note-wa" type="button">💬 Send on WhatsApp</button>
+      </div>
+      <a class="note-next" id="note-brief" href="../brief/index.html">📝 Next step: tell us your style in the design brief →</a>
+    </div>
+  </div>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/qrcodejs/1.0.0/qrcode.min.js"></script>
+  <script src="../pricing.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
